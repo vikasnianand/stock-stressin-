@@ -1,3 +1,10 @@
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-d9b94a?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-d4829f?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-6aa58f?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-d9884f?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-7a85c4?style=for-the-badge&logo=numpy&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GITHUB%20PAGES-9a8580?style=for-the-badge&logo=github&logoColor=white)
+
 # The Sleep Test: could you hold through your worst year?
 
 liveee demo: https://vikasnianand.github.io/stock-stressin-/

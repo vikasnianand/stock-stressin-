@@ -1,0 +1,5 @@
+dropped LLY: only 0 price days
+regime model: 1004 calm and 267 stormy days; the month after a stormy day was 1.9x as jumpy as after a calm day; today the model says stormy
+news: headlines found for 59 of 60 stocks
+news ES3.SI: none (news: empty; search: empty; rss: empty)
+news: 177 headlines for 59 tickers

@@ -1,5 +1,7 @@
 # The Sleep Test: could you hold through your worst year?
 
+liveee demo: https://vikasnianand.github.io/stock-stressin-/
+
 Add the stocks you hold once. The Sleep Test shows how they've moved, gives you a quick brief on any company when you hover over it, lists the latest headlines for your stocks, and runs a **stress test** of your next 12 months so you can see how rough a bad year could get. It runs in the browser. Your stocks are kept on your own device and never uploaded.
 
 > **Important: the prices in this repo are a simulated DEMO set, and the demo has no news.** I built and tested everything with generated prices (`python build_data.py --demo`) because I could not download real prices or news while building. The app shows a **Demo prices** label until you replace them. Run `python build_data.py` once (see below) to switch to real prices and real headlines.

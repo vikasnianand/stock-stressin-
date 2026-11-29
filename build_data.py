@@ -25,6 +25,7 @@ BAD_MOVE = 0.5         # a one-day move bigger than 50% is treated as a data err
 
 # ticker: (name, sector, market beta, sector loading, own (idiosyncratic) annual vol, annual drift, start price)
 U = {
+    "DIS": ("Disney", "cons", 1.20, 0.6, 0.26, -0.03, 140),
  "AAPL": ("Apple", "tech", 1.05, 0.5, 0.18, 0.14, 150), "MSFT": ("Microsoft", "tech", 1.05, 0.6, 0.16, 0.16, 280),
  "NVDA": ("NVIDIA", "tech", 1.45, 0.9, 0.34, 0.40, 40),   "GOOGL": ("Alphabet", "tech", 1.05, 0.5, 0.20, 0.12, 100),
  "AMZN": ("Amazon", "tech", 1.20, 0.5, 0.24, 0.12, 110),  "META": ("Meta Platforms", "tech", 1.25, 0.6, 0.30, 0.20, 200),
@@ -62,6 +63,7 @@ U = {
 
 # One-line "what is this" for the hover card, written by hand (not pulled from anywhere). ticker: (label, description)
 INFO = {
+    "DIS": ("Cons", "Theme parks, films and streaming."),
  "AAPL": ("Tech", "Makes the iPhone, Mac and iPad, and earns from apps and services."),
  "MSFT": ("Tech", "Software and cloud company: Windows, Office, Azure and LinkedIn."),
  "NVDA": ("Tech", "Designs the chips most AI systems run on, plus gaming graphics cards."),

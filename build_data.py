@@ -25,6 +25,16 @@ BAD_MOVE = 0.5         # a one-day move bigger than 50% is treated as a data err
 
 # ticker: (name, sector, market beta, sector loading, own (idiosyncratic) annual vol, annual drift, start price)
 U = {
+     "ANET": ("Arista Networks", "tech", 1.20, 0.7, 0.30, 0.20, 90), "PYPL": ("PayPal", "fin", 1.20, 0.6, 0.30, 0.02, 70),
+ "ADI": ("Analog Devices", "tech", 1.15, 0.7, 0.24, 0.10, 230), "LRCX": ("Lam Research", "tech", 1.50, 0.8, 0.36, 0.18, 90),
+ "KLAC": ("KLA", "tech", 1.35, 0.8, 0.32, 0.16, 700), "C": ("Citigroup", "fin", 1.25, 0.8, 0.22, 0.08, 70),
+ "BLK": ("BlackRock", "fin", 1.15, 0.8, 0.20, 0.12, 950), "SPGI": ("S&P Global", "fin", 1.00, 0.6, 0.18, 0.14, 480),
+ "CVS": ("CVS Health", "health", 0.60, 0.8, 0.22, 0.04, 60), "MDT": ("Medtronic", "health", 0.70, 0.8, 0.18, 0.06, 90),
+ "DHR": ("Danaher", "health", 1.00, 0.8, 0.22, 0.08, 240), "GILD": ("Gilead Sciences", "health", 0.50, 0.8, 0.22, 0.04, 80),
+ "CL": ("Colgate-Palmolive", "cons", 0.45, 0.9, 0.12, 0.04, 90), "MAR": ("Marriott", "cons", 1.25, 0.7, 0.22, 0.12, 260),
+ "HON": ("Honeywell", "ind", 1.10, 0.8, 0.20, 0.06, 200), "DE": ("Deere & Company", "ind", 1.10, 0.8, 0.24, 0.12, 420),
+ "EOG": ("EOG Resources", "energy", 1.20, 1.0, 0.28, 0.06, 120), "NEE": ("NextEra Energy", "ind", 0.45, 0.6, 0.16, 0.08, 80),
+ "CMCSA": ("Comcast", "comm", 0.95, 1.0, 0.22, -0.04, 40), "TMUS": ("T-Mobile US", "comm", 0.55, 1.0, 0.18, 0.12, 220),
      "IBM": ("IBM", "tech", 0.75, 0.6, 0.18, 0.05, 180), "TXN": ("Texas Instruments", "tech", 1.00, 0.7, 0.22, 0.08, 170),
  "MU": ("Micron", "tech", 1.40, 0.8, 0.40, 0.20, 90), "AMAT": ("Applied Materials", "tech", 1.45, 0.8, 0.32, 0.18, 150),
  "INTU": ("Intuit", "tech", 1.15, 0.6, 0.26, 0.15, 600), "NOW": ("ServiceNow", "tech", 1.15, 0.6, 0.30, 0.20, 800),
@@ -73,6 +83,26 @@ U = {
 
 # One-line "what is this" for the hover card, written by hand (not pulled from anywhere). ticker: (label, description)
 INFO = {
+     "ANET": ("Tech", "Network switches that connect large data centres and AI clusters."),
+ "PYPL": ("Payments", "Online payments and digital wallet service."),
+ "ADI": ("Tech", "Makes analogue and mixed-signal chips for industry and cars."),
+ "LRCX": ("Tech", "Makes equipment that etches and deposits layers on chips."),
+ "KLAC": ("Tech", "Makes inspection tools that check chips for defects."),
+ "C": ("Bank", "Global US bank with large operations overseas."),
+ "BLK": ("Bank", "Asset manager behind the iShares ETF range."),
+ "SPGI": ("Fin data", "Credit ratings and financial data, including S&P 500 indexes."),
+ "CVS": ("Health", "Pharmacy chain that also runs health insurance."),
+ "MDT": ("Health", "Makes medical devices like pacemakers and insulin pumps."),
+ "DHR": ("Health", "Makes lab equipment and diagnostic tests."),
+ "GILD": ("Health", "Drug maker known for HIV and liver disease treatments."),
+ "CL": ("Cons", "Toothpaste, soap and pet food brands."),
+ "MAR": ("Cons", "Global hotel chain that owns and franchises hotels."),
+ "HON": ("Ind", "Industrial company making aerospace parts and building controls."),
+ "DE": ("Ind", "Makes farm and construction machinery."),
+ "EOG": ("Energy", "Oil and gas producer focused on US shale fields."),
+ "NEE": ("Utility", "Largest US renewable energy generator and power utility."),
+ "CMCSA": ("Comms", "Owns Xfinity cable and the NBC and Universal media businesses."),
+ "TMUS": ("Comms", "US mobile network operator."),
      "IBM": ("Tech", "Enterprise software, consulting and cloud services."),
  "TXN": ("Tech", "Makes analogue chips used in cars, factories and electronics."),
  "MU": ("Tech", "Makes memory chips for computers, phones and servers."),

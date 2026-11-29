@@ -25,6 +25,16 @@ BAD_MOVE = 0.5         # a one-day move bigger than 50% is treated as a data err
 
 # ticker: (name, sector, market beta, sector loading, own (idiosyncratic) annual vol, annual drift, start price)
 U = {
+     "IBM": ("IBM", "tech", 0.75, 0.6, 0.18, 0.05, 180), "TXN": ("Texas Instruments", "tech", 1.00, 0.7, 0.22, 0.08, 170),
+ "MU": ("Micron", "tech", 1.40, 0.8, 0.40, 0.20, 90), "AMAT": ("Applied Materials", "tech", 1.45, 0.8, 0.32, 0.18, 150),
+ "INTU": ("Intuit", "tech", 1.15, 0.6, 0.26, 0.15, 600), "NOW": ("ServiceNow", "tech", 1.15, 0.6, 0.30, 0.20, 800),
+ "WFC": ("Wells Fargo", "fin", 1.15, 0.8, 0.22, 0.10, 60), "MS": ("Morgan Stanley", "fin", 1.25, 0.8, 0.22, 0.14, 100),
+ "SCHW": ("Charles Schwab", "fin", 1.10, 0.7, 0.24, 0.10, 80), "AXP": ("American Express", "fin", 1.15, 0.7, 0.22, 0.15, 250),
+ "ABT": ("Abbott Laboratories", "health", 0.70, 0.8, 0.16, 0.08, 120), "TMO": ("Thermo Fisher", "health", 0.95, 0.8, 0.20, 0.12, 550),
+ "ISRG": ("Intuitive Surgical", "health", 1.25, 0.6, 0.26, 0.20, 500), "PG": ("Procter & Gamble", "cons", 0.45, 0.9, 0.12, 0.06, 160),
+ "TGT": ("Target", "cons", 0.95, 0.8, 0.26, 0.04, 120), "LOW": ("Lowe's", "cons", 1.10, 0.8, 0.22, 0.12, 250),
+ "BKNG": ("Booking Holdings", "cons", 1.20, 0.6, 0.26, 0.20, 5000), "COP": ("ConocoPhillips", "energy", 1.20, 1.0, 0.28, 0.05, 100),
+ "LMT": ("Lockheed Martin", "ind", 0.40, 0.7, 0.18, 0.10, 450), "UNP": ("Union Pacific", "ind", 1.05, 0.8, 0.20, 0.08, 230),
     "DIS": ("Disney", "cons", 1.20, 0.6, 0.26, -0.03, 140),
  "AAPL": ("Apple", "tech", 1.05, 0.5, 0.18, 0.14, 150), "MSFT": ("Microsoft", "tech", 1.05, 0.6, 0.16, 0.16, 280),
  "NVDA": ("NVIDIA", "tech", 1.45, 0.9, 0.34, 0.40, 40),   "GOOGL": ("Alphabet", "tech", 1.05, 0.5, 0.20, 0.12, 100),
@@ -63,6 +73,26 @@ U = {
 
 # One-line "what is this" for the hover card, written by hand (not pulled from anywhere). ticker: (label, description)
 INFO = {
+     "IBM": ("Tech", "Enterprise software, consulting and cloud services."),
+ "TXN": ("Tech", "Makes analogue chips used in cars, factories and electronics."),
+ "MU": ("Tech", "Makes memory chips for computers, phones and servers."),
+ "AMAT": ("Tech", "Makes the machines that manufacture computer chips."),
+ "INTU": ("Tech", "Owns TurboTax, QuickBooks and Credit Karma."),
+ "NOW": ("Tech", "Software that helps companies run their workflows."),
+ "WFC": ("Bank", "US bank for consumers, businesses and mortgages."),
+ "MS": ("Bank", "Investment bank and wealth management firm."),
+ "SCHW": ("Bank", "Brokerage and banking for individual investors."),
+ "AXP": ("Payments", "Credit cards and payment network with premium customers."),
+ "ABT": ("Health", "Medical devices, diagnostic tests and nutrition products."),
+ "TMO": ("Health", "Supplies lab instruments and research materials."),
+ "ISRG": ("Health", "Makes the da Vinci robots used in surgery."),
+ "PG": ("Cons", "Household brands like Tide, Pampers and Gillette."),
+ "TGT": ("Cons", "US discount retail chain selling groceries and everyday goods."),
+ "LOW": ("Cons", "US home improvement stores."),
+ "BKNG": ("Cons", "Online travel booking, including Booking.com and Kayak."),
+ "COP": ("Energy", "Oil and gas producer with operations around the world."),
+ "LMT": ("Ind", "Defence contractor that builds fighter jets and missiles."),
+ "UNP": ("Ind", "US railroad moving freight across the western US."),
     "DIS": ("Cons", "Theme parks, films and streaming."),
  "AAPL": ("Tech", "Makes the iPhone, Mac and iPad, and earns from apps and services."),
  "MSFT": ("Tech", "Software and cloud company: Windows, Office, Azure and LinkedIn."),

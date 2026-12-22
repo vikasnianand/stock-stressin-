@@ -1,4 +1,4 @@
-regime model: 981 calm and 290 stormy days; the month after a stormy day was 1.9x as jumpy as after a calm day; today the model says stormy
+regime model: 980 calm and 291 stormy days; the month after a stormy day was 1.9x as jumpy as after a calm day; today the model says calm
 news: headlines found for 100 of 101 stocks
 news ES3.SI: none (news: empty; search: empty; rss: empty)
 news: 300 headlines for 100 tickers
